@@ -304,9 +304,6 @@ npm run build
 - **Next.js Discord**: [nextjs.org/discord](https://nextjs.org/discord)
 - **Vercel Support**: [vercel.com/help](https://vercel.com/help)
 
-## License
-
-This project is created for Kilifi Web Studio. Feel free to customize and use it for your business.
 
 ---
 
